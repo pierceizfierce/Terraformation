@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-09T16:33:46.141526+00:00",
+  "findings": [
+    {
+      "address": "azurerm_network_security_rule.approved_admin",
+      "rule_index": 0,
+      "code": "PUBLIC_SENSITIVE_PORTS",
+      "severity": "HIGH",
+      "evidence": "Unrestricted source can match sensitive TCP ports: 22, 3389",
+      "comparison": "new-code",
+      "recommendation": "Block automatic approval; verify effective policy and obtain change review."
+    },
+    {
+      "address": "google_compute_firewall.private_database",
+      "rule_index": 0,
+      "code": "LOGGING_OFF",
+      "severity": "MEDIUM",
+      "evidence": "Firewall allow rule does not indicate logging enabled.",
+      "comparison": "new-code",
+      "recommendation": "Review business justification, logging and compensating controls."
+    },
+    {
+      "address": "google_compute_firewall.private_database",
+      "rule_index": 0,
+      "code": "PUBLIC_SENSITIVE_PORTS",
+      "severity": "HIGH",
+      "evidence": "Unrestricted source can match sensitive TCP ports: 5432",
+      "comparison": "new-code",
+      "recommendation": "Block automatic approval; verify effective policy and obtain change review."
+    },
+    {
+      "address": "nsxt_policy_security_policy.lab_app",
+      "rule_index": null,
+      "code": "DENY_CHANGED",
+      "severity": "HIGH",
+      "evidence": "A prior deny rule was removed or changed.",
+      "comparison": "not-compared",
+      "recommendation": "Block automatic approval; verify effective policy and obtain change review."
+    },
+    {
+      "address": "nsxt_policy_security_policy.lab_app",
+      "rule_index": 0,
+      "code": "PUBLIC_INGRESS",
+      "severity": "MEDIUM",
+      "evidence": "Unrestricted ingress source; verify business need.",
+      "comparison": "not-compared",
+      "recommendation": "Review business justification, logging and compensating controls."
+    },
+    {
+      "address": "nsxt_policy_security_policy_rule.unknown_service",
+      "rule_index": null,
+      "code": "MASKED_POLICY",
+      "severity": "UNKNOWN",
+      "evidence": "Policy fields are unknown, sensitive or missing in planned values.",
+      "comparison": "not-compared",
+      "recommendation": "Resolve missing evidence or extend supported policy coverage before approval."
+    },
+    {
+      "address": "azurerm_network_security_rule.legacy_deny",
+      "rule_index": null,
+      "code": "POLICY_REMOVAL",
+      "severity": "HIGH",
+      "evidence": "Firewall resource is scheduled for deletion or replacement; review security and availability.",
+      "comparison": "not-compared",
+      "recommendation": "Block automatic approval; verify effective policy and obtain change review."
+    }
+  ],
+  "coverage": {
+    "reviewed": 5,
+    "ignored": 0,
+    "unsupported": 0
+  },
+  "summary": {
+    "HIGH": 4,
+    "MEDIUM": 2,
+    "UNKNOWN": 1
+  }
+}

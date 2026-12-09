@@ -1,0 +1,114 @@
+{
+  "routes": {
+    "dev-shared": {
+      "destination": "10.30.0.0/16",
+      "from": "dev",
+      "key": "dev-shared",
+      "to": "shared"
+    },
+    "prod-shared": {
+      "destination": "10.30.0.0/16",
+      "from": "prod",
+      "key": "prod-shared",
+      "to": "shared"
+    },
+    "shared-dev": {
+      "destination": "10.20.0.0/16",
+      "from": "shared",
+      "key": "shared-dev",
+      "to": "dev"
+    },
+    "shared-prod": {
+      "destination": "10.10.0.0/16",
+      "from": "shared",
+      "key": "shared-prod",
+      "to": "prod"
+    }
+  },
+  "subnets": {
+    "dev-attach-0": {
+      "az": 0,
+      "cidr": "10.20.0.0/24",
+      "key": "dev-attach-0",
+      "kind": "attach",
+      "vpc": "dev"
+    },
+    "dev-attach-1": {
+      "az": 1,
+      "cidr": "10.20.1.0/24",
+      "key": "dev-attach-1",
+      "kind": "attach",
+      "vpc": "dev"
+    },
+    "dev-workload-0": {
+      "az": 0,
+      "cidr": "10.20.10.0/24",
+      "key": "dev-workload-0",
+      "kind": "workload",
+      "vpc": "dev"
+    },
+    "dev-workload-1": {
+      "az": 1,
+      "cidr": "10.20.11.0/24",
+      "key": "dev-workload-1",
+      "kind": "workload",
+      "vpc": "dev"
+    },
+    "prod-attach-0": {
+      "az": 0,
+      "cidr": "10.10.0.0/24",
+      "key": "prod-attach-0",
+      "kind": "attach",
+      "vpc": "prod"
+    },
+    "prod-attach-1": {
+      "az": 1,
+      "cidr": "10.10.1.0/24",
+      "key": "prod-attach-1",
+      "kind": "attach",
+      "vpc": "prod"
+    },
+    "prod-workload-0": {
+      "az": 0,
+      "cidr": "10.10.10.0/24",
+      "key": "prod-workload-0",
+      "kind": "workload",
+      "vpc": "prod"
+    },
+    "prod-workload-1": {
+      "az": 1,
+      "cidr": "10.10.11.0/24",
+      "key": "prod-workload-1",
+      "kind": "workload",
+      "vpc": "prod"
+    },
+    "shared-attach-0": {
+      "az": 0,
+      "cidr": "10.30.0.0/24",
+      "key": "shared-attach-0",
+      "kind": "attach",
+      "vpc": "shared"
+    },
+    "shared-attach-1": {
+      "az": 1,
+      "cidr": "10.30.1.0/24",
+      "key": "shared-attach-1",
+      "kind": "attach",
+      "vpc": "shared"
+    },
+    "shared-workload-0": {
+      "az": 0,
+      "cidr": "10.30.10.0/24",
+      "key": "shared-workload-0",
+      "kind": "workload",
+      "vpc": "shared"
+    },
+    "shared-workload-1": {
+      "az": 1,
+      "cidr": "10.30.11.0/24",
+      "key": "shared-workload-1",
+      "kind": "workload",
+      "vpc": "shared"
+    }
+  }
+}

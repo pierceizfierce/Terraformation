@@ -1,0 +1,2 @@
+# Security
+Fictional IP space only. No credentials, public subnets, automatic propagation or default-route access. Native provider uses approved AWS credential chain. Use least-privilege Terraform execution role scoped to lab; no root keys. Protect state/plan. Review cost, blast radius and routes before deployment, validate bidirectional allowed and blocked flows and revert only approved lab resources. Route isolation is not a replacement for workload firewall policy.

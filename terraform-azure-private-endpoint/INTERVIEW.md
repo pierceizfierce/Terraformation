@@ -1,0 +1,2 @@
+# Interview
+Explain Private Endpoint vs service endpoint, why the standard storage FQDN must resolve privately and still pass TLS hostname validation, why the private DNS zone group is better than hardcoding a record, why a 403 may be authorization rather than routing, why private endpoint subnet policies need enabling for NSG enforcement, and how on-prem forwarding would work. Describe Terraform resource references and dependency order. Mock design tests passed, no live Azure resources tested.

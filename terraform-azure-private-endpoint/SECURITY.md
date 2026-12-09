@@ -1,0 +1,2 @@
+# Security
+Private-only new account, HTTPS/TLS 1.2, shared key and anonymous nested public access disabled, endpoint subnet NSG, no embedded secrets. Use approved Azure identity and scoped data-plane role separately; protect state which may contain sensitive computed values. Never change a real account to private-only before confirming client reachability and recovery access. No automated apply, delete or public-access bypass.

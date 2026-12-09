@@ -1,0 +1,14 @@
+{
+  "design": {
+    "allowed_port": 443,
+    "dns_zone": "privatelink.blob.core.windows.net",
+    "fqdn": "atlasnetlab20261209.blob.core.windows.net",
+    "mock_endpoint_ip": "10.40.2.10",
+    "private_endpoint": "10.40.2.0/24",
+    "public_network_access": false,
+    "shared_key": false,
+    "storage_name": "atlasnetlab20261209",
+    "vnet": "10.40.0.0/16",
+    "workload": "10.40.1.0/24"
+  }
+}

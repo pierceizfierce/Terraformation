@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-09T16:33:46.013308+00:00",
+  "findings": [],
+  "coverage": {
+    "reviewed": 3,
+    "ignored": 0,
+    "unsupported": 0
+  },
+  "summary": {
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+  }
+}

@@ -1,0 +1,2 @@
+# Interview
+Explain attachment subnet versus workload subnet; TGW association determines which table traffic entering an attachment uses, while propagation populates routes. Explain explicit static routes and return path, prod/dev isolation, cidrsubnet math, for_each dependencies and stateful SG replies. Contrast with Azure hub/spoke and GCP NCC. Discuss limitations of routing-only segmentation and optional future inspection VPC/BGP connection. Offline design tests do not establish live forwarding.
