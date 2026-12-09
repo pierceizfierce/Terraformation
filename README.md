@@ -1,50 +1,130 @@
-# Terraformation | Infrastructure as Code & Network Automation
+# Terraformation | Infrastructure as Code & Cloud Network Automation
 
-A collection of Terraform projects demonstrating cloud networking,
-infrastructure automation, network security, and hybrid cloud architecture.
+A collection of Terraform projects and infrastructure automation tools
+demonstrating cloud networking, infrastructure provisioning, network
+security, and configuration validation.
 
-These projects explore practical engineering scenarios across AWS,
-Microsoft Azure, Google Cloud, and VMware NSX.
+The repository explores practical engineering scenarios across AWS,
+Microsoft Azure, Google Cloud Platform, and VMware NSX.
 
 ## Featured Projects
 
 | Project | Description |
 |---|---|
-| [AWS Transit Gateway](./terraform-aws-transit-gateway) | Centralized VPC connectivity, network segmentation, and routing |
-| [Azure Private Endpoint](./terraform-azure-private-endpoint) | Private service connectivity, private DNS, and network security |
-| [GCP Secure GKE](./terraform-gcp-secure-gke) | Kubernetes infrastructure and cloud network security |
-| [VMware NSX Microsegmentation](./terraform-nsx-microsegmentation) | Distributed firewall policies and workload segmentation |
-| [Terraform Firewall Policy Validator](./terraform-firewall-policy-validator) | Python-based analysis of Terraform plans for potential firewall security risks |
+| [AWS Transit Gateway](./terraform-aws-transit-gateway) | Centralized connectivity, VPC segmentation, shared services, and routing. |
+| [Azure Private Endpoint](./terraform-azure-private-endpoint) | Private service connectivity, private DNS, and storage security. |
+| [Terraform Firewall Policy Validator](./terraform-firewall-policy-validator) | Python-based analysis of Terraform plans to identify potential firewall security risks. |
+| [VMware NSX Microsegmentation](./terraform-nsx-microsegmentation) | Distributed firewall policies, workload segmentation, and network isolation. |
+| [GCP Secure GKE](./terraform-gcp-secure-gke) | Kubernetes infrastructure provisioning and cloud network security. |
+
+## Cloud Networking and Infrastructure
+
+### AWS
+
+- Transit Gateway architecture
+- VPC connectivity
+- Network segmentation
+- Centralized routing
+- Shared services networking
+- Environment isolation
+
+### Microsoft Azure
+
+- Private endpoints
+- Private DNS integration
+- Virtual network connectivity
+- Network security groups
+- Private storage connectivity
+
+### Google Cloud Platform
+
+- Google Kubernetes Engine (GKE)
+- Kubernetes infrastructure provisioning
+- Cloud network configuration
+- Infrastructure security
+
+### VMware NSX
+
+- Microsegmentation
+- Distributed firewall policies
+- Overlay networking
+- Workload isolation
+- Security group-based policies
+
+## Infrastructure Troubleshooting and Validation
+
+The Terraform Firewall Policy Validator uses Python to analyze
+Terraform plan JSON data for potential network security risks.
+
+The project explores:
+
+- Firewall rule auditing
+- Overly permissive network access
+- Infrastructure configuration validation
+- Automated security reporting
+- Pre-deployment security checks
+- Multi-platform firewall policy analysis
+- Structured error handling
+
+Supported policy examples include Azure Network Security Groups,
+Google Cloud VPC firewall rules, and VMware NSX firewall policies.
 
 ## Technical Skills Demonstrated
 
 - Infrastructure as Code (IaC)
-- Multi-cloud networking
-- Network segmentation and routing
+- Terraform and HashiCorp Configuration Language (HCL)
+- Terraform modules and variables
+- Multi-cloud network engineering
+- Enterprise network architecture
+- Network routing and segmentation
 - Private cloud connectivity
-- Firewall policy validation
+- Infrastructure security
 - Kubernetes infrastructure
-- Terraform variables and modules
-- Python-based infrastructure validation
-- Security-focused infrastructure design
+- Python scripting
+- JSON processing
+- Automated infrastructure validation
+- Git and version control
 
 ## Security Practices
 
 - Separation of configuration and sensitive credentials
 - Exclusion of Terraform state and local provider files from Git
-- Least-privilege and network segmentation principles
-- Use of illustrative network addresses and lab configurations
-- Infrastructure validation before deployment
+- Use of illustrative IP addresses and lab configurations
+- Least-privilege security principles
+- Network segmentation and environment isolation
+- Restricted network access
+- Pre-deployment infrastructure validation
+- Human-reviewed infrastructure changes
+
+## Testing and Documentation
+
+Projects include, where applicable:
+
+- Commented Terraform configuration
+- Python automation scripts
+- Architecture and configuration documentation
+- Mock network configurations
+- Example variables
+- Terraform validation and tests
+- Python unit tests
+- Security considerations
+- Example reports
 
 ## Getting Started
 
-Review the README within each project directory for its individual
-requirements, architecture, configuration, and validation procedures.
+Each project contains its own README with project-specific
+requirements, configuration details, and validation instructions.
+
+Review the documentation before initializing or deploying
+any infrastructure.
 
 ## Disclaimer
 
-These projects are intended for personal labs, technical demonstrations,
-and professional development. They are not represented as validated
-production deployments.
+These projects are intended for personal labs, technical
+demonstrations, and professional development.
 
-Review all configurations before deploying them to any environment.
+They explore infrastructure design and automation concepts
+and are not represented as validated production deployments.
+
+All configurations should be reviewed, tested, and approved
+before deployment to live infrastructure.
