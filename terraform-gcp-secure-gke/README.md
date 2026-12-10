@@ -39,7 +39,6 @@ All ranges are configurable. Verify non-overlap with other networks before deplo
 - `outputs.tf`: cluster details and kubectl connection command.
 - `kubernetes/`: optional demo namespace and default-deny network policy.
 - `SECURITY.md`: security controls and limitations.
-- `INTERVIEW.md`: explanation and Azure comparisons.
 
 ## Prerequisites
 
