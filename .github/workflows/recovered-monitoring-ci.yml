@@ -1,0 +1,32 @@
+name: Recovered Terraform Monitoring CI
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    name: Validate recovered monitoring configuration
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: terraform-multicloud-network-monitoring
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: hashicorp/setup-terraform@b9cd54a3c349d3f38e8881555d616ced269862dd
+        with:
+          terraform_version: 1.14.3
+          terraform_wrapper: false
+      - run: terraform fmt -check -recursive
+      - run: terraform init -backend=false -input=false
+      - run: terraform validate
+      - run: terraform test
+      - run: terraform init -backend=false -input=false -lockfile=readonly
+        working-directory: terraform-multicloud-network-monitoring/native-cloud
+      - run: terraform validate
+        working-directory: terraform-multicloud-network-monitoring/native-cloud
+      - run: terraform test
+        working-directory: terraform-multicloud-network-monitoring/native-cloud

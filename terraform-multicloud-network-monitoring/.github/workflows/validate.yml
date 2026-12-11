@@ -1,0 +1,32 @@
+name: Offline monitoring configuration
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: hashicorp/setup-terraform@b9cd54a3c349d3f38e8881555d616ced269862dd
+        with:
+          terraform_version: "1.12.2"
+      - run: terraform fmt -check -recursive
+      - run: terraform init -backend=false -input=false
+      - run: terraform validate
+      - run: terraform test
+      - run: terraform plan -input=false -out=demo.tfplan
+      - run: terraform show -json demo.tfplan > demo.plan.json
+      - run: python render.py --plan demo.plan.json --destination generated
+  native-schema:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: native-cloud
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: hashicorp/setup-terraform@b9cd54a3c349d3f38e8881555d616ced269862dd
+        with:
+          terraform_version: "1.12.2"
+      - run: terraform init -backend=false -input=false
+      - run: terraform validate
+      - run: terraform test

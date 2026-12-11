@@ -1,0 +1,16 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.auto.tfvars.json
+*.plan.json
+plan.json
+generated/
+!examples/generated/
+!examples/generated/*.json
+!examples/generated/*.yml
+.env
+*.pem
+*.key
+__pycache__/
