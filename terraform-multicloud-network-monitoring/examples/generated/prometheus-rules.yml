@@ -1,0 +1,111 @@
+{
+  "groups": [
+    {
+      "name": "hybrid-network",
+      "rules": [
+        {
+          "alert": "HybridPathCritical",
+          "annotations": {
+            "summary": "Hybrid path has a critical observation"
+          },
+          "expr": "hybrid_path_state == 2",
+          "for": "2m",
+          "labels": {
+            "severity": "critical"
+          }
+        },
+        {
+          "alert": "HybridPathDegraded",
+          "annotations": {
+            "summary": "Hybrid path degraded"
+          },
+          "expr": "hybrid_path_state == 1",
+          "for": "5m",
+          "labels": {
+            "severity": "warning"
+          }
+        },
+        {
+          "alert": "HybridTelemetryUnknown",
+          "annotations": {
+            "summary": "Hybrid path evidence incomplete"
+          },
+          "expr": "hybrid_path_state == 3",
+          "for": "2m",
+          "labels": {
+            "severity": "warning"
+          }
+        },
+        {
+          "alert": "HybridLatencyHigh",
+          "annotations": {
+            "summary": "Probe RTT above threshold"
+          },
+          "expr": "hybrid_path_latency_ms >= 100",
+          "for": "5m",
+          "labels": {
+            "severity": "warning"
+          }
+        },
+        {
+          "alert": "HybridLossHigh",
+          "annotations": {
+            "summary": "Probe packet loss above threshold"
+          },
+          "expr": "hybrid_path_loss_percent >= 2",
+          "for": "5m",
+          "labels": {
+            "severity": "warning"
+          }
+        },
+        {
+          "alert": "HybridTelemetryStale",
+          "annotations": {
+            "summary": "Collector sample timestamp is stale"
+          },
+          "expr": "time() - hybrid_sample_timestamp_seconds > 300",
+          "for": "2m",
+          "labels": {
+            "severity": "warning"
+          }
+        },
+        {
+          "alert": "HybridPathTelemetryMissing",
+          "annotations": {
+            "summary": "Expected path time series missing"
+          },
+          "expr": "absent(hybrid_path_state{path=\"azure-branch\"})",
+          "for": "2m",
+          "labels": {
+            "path": "azure-branch",
+            "severity": "warning"
+          }
+        },
+        {
+          "alert": "HybridPathTelemetryMissing",
+          "annotations": {
+            "summary": "Expected path time series missing"
+          },
+          "expr": "absent(hybrid_path_state{path=\"azure-gcp-primary\"})",
+          "for": "2m",
+          "labels": {
+            "path": "azure-gcp-primary",
+            "severity": "warning"
+          }
+        },
+        {
+          "alert": "HybridPathTelemetryMissing",
+          "annotations": {
+            "summary": "Expected path time series missing"
+          },
+          "expr": "absent(hybrid_path_state{path=\"azure-gcp-secondary\"})",
+          "for": "2m",
+          "labels": {
+            "path": "azure-gcp-secondary",
+            "severity": "warning"
+          }
+        }
+      ]
+    }
+  ]
+}
