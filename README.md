@@ -142,7 +142,3 @@ before deployment to live infrastructure.
 ## Automated testing
 
 See [GitHub Actions CI](./CI.md) for the offline validation workflow, local test commands and security scope.
-
-## Recovered monitoring project
-
-- [Multi-Cloud Network Monitoring with Terraform](./terraform-multicloud-network-monitoring)
