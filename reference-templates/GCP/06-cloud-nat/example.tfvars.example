@@ -1,0 +1,7 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "atlas-nat"
+router = "atlas-router"
+region = "us-central1"
+subnetwork = "projects/atlas-demo-project/regions/us-central1/subnetworks/atlas-private-subnet"

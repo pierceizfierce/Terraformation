@@ -1,0 +1,7 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+kubeconfig_path = "/home/atlas/.kube/lab-config"
+kube_context = "atlas-lab"
+name = "atlas-app-pdb"
+namespace = "atlas-lab"
+app_label = "atlas-app"

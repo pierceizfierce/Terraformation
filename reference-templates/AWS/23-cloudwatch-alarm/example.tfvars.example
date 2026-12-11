@@ -1,0 +1,7 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+region = "us-east-1"
+name = "atlas-unhealthy-target"
+load_balancer_dimension = "app/atlas-private-alb/0123456789abcdef"
+target_group_dimension = "targetgroup/atlas-app/0123456789abcdef"
+notification_arn = "arn:aws:sns:us-east-1:111122223333:atlas-alerts"

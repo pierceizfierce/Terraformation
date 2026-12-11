@@ -1,0 +1,6 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+region = "us-east-1"
+name = "atlas-dx-lab"
+location = "EqDC2"
+bandwidth = "1Gbps"

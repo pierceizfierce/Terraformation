@@ -6,6 +6,7 @@ provider "registry.terraform.io/vmware/nsxt" {
   constraints = "3.12.1"
   hashes = [
     "h1:S93szgogdDuPeMPPz6pgGz/a9T+Buo4xe4En5vPUqRQ=",
+    "h1:i+lK4FrhtUVlhLGtodFitvQscfrqAFsTaLFkat6dT+Y=",
     "zh:0b1fdfec503f5ad826fda54cc464b91f78be4936865ec6c129dfc6da9c110275",
     "zh:21ff10cf05704dbd6d4671f6894760e43539e45cfcbcddad4ff689cfb4f9dda6",
     "zh:2b2e0c0875bccff372282047fe3c04b7183e16df87a1200c9e2603811b29ad4e",

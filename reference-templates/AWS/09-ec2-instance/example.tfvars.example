@@ -1,0 +1,9 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+region = "us-east-1"
+name = "atlas-private-ec2"
+ami_id = "ami-0123456789abcdef0"
+instance_type = "t3.micro"
+subnet_id = "subnet-0123456789abcdef0"
+security_group_id = "sg-0123456789abcdef0"
+instance_profile = "atlas-ssm-profile"

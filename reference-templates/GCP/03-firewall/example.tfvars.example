@@ -1,0 +1,9 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "atlas-app-allow"
+network = "atlas-lab-vpc"
+source_cidr = "10.20.10.0/24"
+port = 443
+priority = 1000
+target_tag = "atlas-app"

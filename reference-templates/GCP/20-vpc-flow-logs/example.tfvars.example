@@ -1,0 +1,5 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "atlas-vpc-flow"
+vpn_tunnel = "projects/111122223333/regions/us-central1/vpnTunnels/atlas-hybrid-tunnel"

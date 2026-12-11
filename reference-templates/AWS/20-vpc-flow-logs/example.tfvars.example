@@ -1,0 +1,7 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+region = "us-east-1"
+name = "atlas-vpc-flow-logs"
+vpc_id = "vpc-0123456789abcdef0"
+log_group_arn = "arn:aws:logs:us-east-1:111122223333:log-group:/atlas/vpc-flow-logs"
+iam_role_arn = "arn:aws:iam::111122223333:role/atlas-flow-log-writer"

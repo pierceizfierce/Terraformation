@@ -1,0 +1,8 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+subscription_id = "00000000-0000-0000-0000-000000000001"
+name = "apps"
+cluster_id = "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/atlas-lab-rg/providers/Microsoft.ContainerService/managedClusters/atlas-aks"
+subnet_id = "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/atlas-lab-rg/providers/Microsoft.Network/virtualNetworks/atlas-hub/subnets/aks-nodes"
+vm_size = "Standard_D4s_v5"
+node_count = 2

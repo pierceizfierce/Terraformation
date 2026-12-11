@@ -1,0 +1,5 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+subscription_id = "00000000-0000-0000-0000-000000000001"
+scope_id = "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/atlas-lab-rg"
+principal_id = "11111111-2222-4333-8444-555555555555"

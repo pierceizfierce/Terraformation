@@ -1,0 +1,17 @@
+# Offline fixture only: no credentials or real target.
+apiVersion: v1
+kind: Config
+clusters:
+  - name: mock
+    cluster:
+      insecure-skip-tls-verify: true
+      server: https://192.0.2.10
+contexts:
+  - name: atlas-lab
+    context:
+      cluster: mock
+      user: mock
+current-context: atlas-lab
+users:
+  - name: mock
+    user: {}

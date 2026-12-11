@@ -1,0 +1,6 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "atlas-network-rx-rate"
+instance_id = "1111222233334444555"
+notification_channel = "projects/atlas-demo-project/notificationChannels/1111222233334444"

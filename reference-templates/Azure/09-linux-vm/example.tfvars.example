@@ -1,0 +1,10 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+subscription_id = "00000000-0000-0000-0000-000000000001"
+name = "atlas-private-vm"
+resource_group = "atlas-lab-rg"
+location = "eastus2"
+nic_id = "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/atlas-lab-rg/providers/Microsoft.Network/networkInterfaces/atlas-private-nic"
+size = "Standard_D2s_v5"
+admin_username = "atlasadmin"
+ssh_public_key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAABAgMEBQYHCAkKCwwNDg8QERITFBUWFxgZGhscHR4f mock-only"

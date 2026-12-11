@@ -1,0 +1,11 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+kubeconfig_path = "/home/atlas/.kube/lab-config"
+kube_context = "atlas-lab"
+name = "atlas-app-ingress"
+namespace = "atlas-lab"
+ingress_class = "internal-nginx"
+hostname = "app.lab.example"
+tls_secret_name = "atlas-tls"
+backend_service = "atlas-app"
+port = 443

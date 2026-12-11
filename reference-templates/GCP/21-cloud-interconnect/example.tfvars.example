@@ -1,0 +1,6 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "atlas-partner-attachment"
+region = "us-central1"
+router_id = "projects/atlas-demo-project/regions/us-central1/routers/atlas-hybrid-router"

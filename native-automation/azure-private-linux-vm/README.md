@@ -1,0 +1,3 @@
+# Azure Private Linux VM
+
+Provisions private Linux VM, NIC and scoped NSG on an existing approved subnet. No public IP; SSH only from a specific management CIDR, password authentication disabled, secure boot/vTPM enabled, system-assigned identity. Uses Ubuntu 24.04 image reference; verify regional image/SKU availability. Example identifiers and synthetic public key are not real. Requires approved private management path, subnet, resource group, egress/DNS and existing SSH public key. Use `terraform init -backend=false`, `terraform validate`, `terraform test` for mocked plans; real apply only after approved cost, access and plan review.

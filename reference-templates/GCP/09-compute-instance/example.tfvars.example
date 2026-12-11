@@ -1,0 +1,9 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "atlas-private-vm"
+zone = "us-central1-a"
+machine_type = "e2-medium"
+subnetwork = "projects/atlas-demo-project/regions/us-central1/subnetworks/atlas-private"
+service_account = "atlas-vm@atlas-demo-project.iam.gserviceaccount.com"
+image = "debian-cloud/debian-12"

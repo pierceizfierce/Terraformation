@@ -1,0 +1,8 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+region = "us-east-1"
+name = "atlas-lab-vpc"
+cidr = "10.10.0.0/16"
+dns_support = true
+dns_hostnames = true
+tenancy = "default"

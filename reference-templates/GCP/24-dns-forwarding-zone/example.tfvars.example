@@ -1,0 +1,8 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "atlas-hybrid-forward"
+dns_name = "corp.lab.example."
+network = "projects/atlas-demo-project/global/networks/atlas-hub"
+resolver_a = "10.60.10.53"
+resolver_b = "10.60.10.54"
