@@ -1,0 +1,7 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+vsphere_server = "vcenter.lab.example"
+name = "atlas-lab-portgroup"
+dvs_uuid = "11111111-2222-4333-8444-555555555555"
+vlan_id = 120
+port_count = 8

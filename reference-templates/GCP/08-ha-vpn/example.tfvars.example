@@ -1,0 +1,6 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "atlas-ha-vpn"
+network = "projects/atlas-demo-project/global/networks/atlas-hub"
+region = "us-central1"

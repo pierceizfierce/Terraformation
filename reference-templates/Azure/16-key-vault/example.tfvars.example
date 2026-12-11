@@ -1,0 +1,7 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+subscription_id = "00000000-0000-0000-0000-000000000001"
+name = "atlasdemo-vault"
+resource_group = "atlas-lab-rg"
+location = "eastus2"
+tenant_id = "11111111-2222-4333-8444-555555555555"

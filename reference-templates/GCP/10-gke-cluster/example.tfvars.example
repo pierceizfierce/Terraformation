@@ -1,0 +1,11 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "atlas-gke"
+zone = "us-central1-a"
+network = "projects/atlas-demo-project/global/networks/atlas-hub"
+subnetwork = "projects/atlas-demo-project/regions/us-central1/subnetworks/atlas-private"
+pod_range_name = "gke-pods"
+service_range_name = "gke-services"
+master_cidr = "172.16.100.0/28"
+service_account = "atlas-gke@atlas-demo-project.iam.gserviceaccount.com"

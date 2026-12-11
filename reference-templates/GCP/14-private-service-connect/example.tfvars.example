@@ -1,0 +1,9 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "atlas-psc"
+region = "us-central1"
+network = "projects/atlas-demo-project/global/networks/atlas-hub"
+subnetwork = "projects/atlas-demo-project/regions/us-central1/subnetworks/atlas-private"
+address = "projects/atlas-demo-project/regions/us-central1/addresses/atlas-psc-ip"
+service_attachment = "projects/atlas-producer-demo/regions/us-central1/serviceAttachments/atlas-api"

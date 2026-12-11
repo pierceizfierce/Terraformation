@@ -148,3 +148,7 @@ before deployment to live infrastructure.
 ## Automated testing
 
 See [GitHub Actions CI](./CI.md) for the offline validation workflow, local test commands and security scope.
+
+## Native Reference Template Library
+
+Explore the [complete reference-template index](reference-templates/README.md): 80 independent native Terraform HCL templates with commented inputs, synthetic examples, complete resource/module option references, security guidance, and offline validation. These references are separate from the deployable portfolio labs; no live infrastructure is deployed by their default mock/render tests.

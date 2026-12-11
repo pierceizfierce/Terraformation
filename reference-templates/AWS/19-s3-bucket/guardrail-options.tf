@@ -1,0 +1,30 @@
+# Comment-only HCL references for guardrails.tf. Do not paste literal dotted paths.
+# aws_s3_bucket_public_access_block
+# block_public_acls: "bool" (optional)
+# block_public_policy: "bool" (optional)
+# bucket: "string" (required)
+# id: "string" (optional)
+# ignore_public_acls: "bool" (optional)
+# restrict_public_buckets: "bool" (optional)
+# aws_s3_bucket_ownership_controls
+# bucket: "string" (required)
+# id: "string" (optional)
+# rule { ... } (list)
+# rule.object_ownership: "string" (required)
+# aws_s3_bucket_versioning
+# bucket: "string" (required)
+# expected_bucket_owner: "string" (optional)
+# id: "string" (optional)
+# mfa: "string" (optional)
+# versioning_configuration { ... } (list)
+# versioning_configuration.mfa_delete: "string" (optional)
+# versioning_configuration.status: "string" (required)
+# aws_s3_bucket_server_side_encryption_configuration
+# bucket: "string" (required)
+# expected_bucket_owner: "string" (optional)
+# id: "string" (optional)
+# rule { ... } (set)
+# rule.bucket_key_enabled: "bool" (optional)
+# rule.apply_server_side_encryption_by_default { ... } (list)
+# rule.apply_server_side_encryption_by_default.kms_master_key_id: "string" (optional)
+# rule.apply_server_side_encryption_by_default.sse_algorithm: "string" (required)

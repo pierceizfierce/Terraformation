@@ -1,0 +1,8 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+subscription_id = "00000000-0000-0000-0000-000000000001"
+name = "atlas-hybrid-rt"
+resource_group = "atlas-lab-rg"
+location = "eastus2"
+destination_cidr = "10.60.0.0/16"
+next_hop_ip = "10.20.1.4"

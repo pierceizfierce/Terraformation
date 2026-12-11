@@ -1,0 +1,9 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "apps"
+cluster_name = "atlas-gke"
+zone = "us-central1-a"
+machine_type = "e2-standard-2"
+node_count = 2
+service_account = "atlas-gke@atlas-demo-project.iam.gserviceaccount.com"

@@ -1,0 +1,10 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+kubeconfig_path = "/home/atlas/.kube/lab-config"
+kube_context = "atlas-lab"
+name = "atlas-app-hpa"
+namespace = "atlas-lab"
+deployment = "atlas-app"
+min_replicas = 2
+max_replicas = 5
+target_cpu = 70

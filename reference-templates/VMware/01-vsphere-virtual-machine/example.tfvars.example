@@ -1,0 +1,11 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+vsphere_server = "vcenter.lab.example"
+name = "atlas-lab-vm"
+resource_pool_id = "resgroup-101"
+datastore_id = "datastore-201"
+network_id = "dvportgroup-301"
+template_uuid = "11111111-2222-4333-8444-555555555555"
+guest_id = "ubuntu64Guest"
+num_cpus = 2
+memory_mb = 4096

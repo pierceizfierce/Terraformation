@@ -1,0 +1,6 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+region = "us-east-1"
+name = "atlas-nat"
+subnet_id = "subnet-0123456789abcdef0"
+allocation_id = "eipalloc-0123456789abcdef0"

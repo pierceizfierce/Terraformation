@@ -1,0 +1,7 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+region = "us-east-1"
+name = "atlas-inspection"
+vpc_id = "vpc-0123456789abcdef0"
+subnet_id = "subnet-0123456789abcdef0"
+policy_arn = "arn:aws:network-firewall:us-east-1:111122223333:firewall-policy/atlas-approved"

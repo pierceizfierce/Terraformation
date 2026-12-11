@@ -1,0 +1,7 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+region = "us-east-1"
+name = "atlas-capture-session"
+source_eni = "eni-0123456789abcdef0"
+mirror_target_id = "tmt-0123456789abcdef0"
+mirror_filter_id = "tmf-0123456789abcdef0"

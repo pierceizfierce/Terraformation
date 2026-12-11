@@ -1,0 +1,7 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+region = "us-east-1"
+name = "atlas-eks"
+role_arn = "arn:aws:iam::111122223333:role/atlas-eks-cluster"
+subnet_a = "subnet-0123456789abcdef0"
+subnet_b = "subnet-1123456789abcdef0"

@@ -1,0 +1,9 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+subscription_id = "00000000-0000-0000-0000-000000000001"
+name = "atlas-inspection"
+resource_group = "atlas-lab-rg"
+location = "eastus2"
+policy_id = "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/atlas-lab-rg/providers/Microsoft.Network/firewallPolicies/atlas-approved"
+subnet_id = "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/atlas-lab-rg/providers/Microsoft.Network/virtualNetworks/atlas-hub/subnets/AzureFirewallSubnet"
+public_ip_id = "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/atlas-lab-rg/providers/Microsoft.Network/publicIPAddresses/atlas-fw-pip"

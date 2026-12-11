@@ -1,0 +1,6 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "atlas-app-secret"
+location = "us-central1"
+kms_key_name = "projects/atlas-demo-project/locations/us-central1/keyRings/atlas-secrets/cryptoKeys/atlas-secret"

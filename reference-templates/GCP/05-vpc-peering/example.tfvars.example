@@ -1,0 +1,6 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "atlas-peer"
+network = "projects/atlas-demo-project/global/networks/atlas-hub"
+peer_network = "projects/atlas-peer-project/global/networks/atlas-spoke"

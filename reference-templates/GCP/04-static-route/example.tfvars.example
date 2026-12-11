@@ -1,0 +1,9 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "atlas-hybrid-route"
+network = "atlas-lab-vpc"
+destination_cidr = "10.60.0.0/16"
+next_hop_ip = "10.30.1.4"
+priority = 1000
+target_tag = "atlas-hybrid"

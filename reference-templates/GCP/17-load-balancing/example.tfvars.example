@@ -1,0 +1,8 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+project_id = "atlas-demo-project"
+name = "atlas-internal-backend"
+region = "us-central1"
+health_check = "projects/atlas-demo-project/regions/us-central1/healthChecks/atlas-https"
+instance_group = "projects/atlas-demo-project/zones/us-central1-a/instanceGroups/atlas-apps"
+port_name = "https"

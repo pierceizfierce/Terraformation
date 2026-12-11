@@ -1,0 +1,13 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+subscription_id = "00000000-0000-0000-0000-000000000001"
+name = "atlas-private-appgw"
+resource_group = "atlas-lab-rg"
+location = "eastus2"
+subnet_id = "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/atlas-lab-rg/providers/Microsoft.Network/virtualNetworks/atlas-hub/subnets/appgw"
+frontend_ip = "10.20.2.10"
+identity_id = "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/atlas-lab-rg/providers/Microsoft.ManagedIdentity/userAssignedIdentities/atlas-appgw"
+policy_id = "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/atlas-lab-rg/providers/Microsoft.Network/applicationGatewayWebApplicationFirewallPolicies/atlas-waf"
+certificate_secret_id = "https://atlasdemo-vault.vault.azure.net/secrets/frontend-cert/"
+frontend_hostname = "app.lab.example"
+backend_fqdn = "backend.lab.example"

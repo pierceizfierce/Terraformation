@@ -1,0 +1,9 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+subscription_id = "00000000-0000-0000-0000-000000000001"
+name = "atlas-er-lab"
+resource_group = "atlas-lab-rg"
+location = "eastus2"
+provider_name = "Equinix"
+peering_location = "Washington DC"
+bandwidth_mbps = 50

@@ -1,0 +1,5 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+region = "us-east-1"
+name = "atlas/lab/application"
+kms_key_id = "arn:aws:kms:us-east-1:111122223333:key/11111111-2222-4333-8444-555555555555"

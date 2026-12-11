@@ -1,0 +1,7 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+region = "us-east-1"
+name = "atlas-app-sg"
+vpc_id = "vpc-0123456789abcdef0"
+source_cidr = "10.20.10.0/24"
+port = 443

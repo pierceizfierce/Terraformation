@@ -1,0 +1,8 @@
+# Mock configuration. Copy to a private .tfvars only for an authorized lab.
+enable_lab = false
+region = "us-east-1"
+name = "atlas-hybrid-vpn"
+customer_gateway_id = "cgw-0123456789abcdef0"
+transit_gateway_id = "tgw-0123456789abcdef0"
+local_cidr = "10.60.0.0/16"
+remote_cidr = "10.10.0.0/16"
